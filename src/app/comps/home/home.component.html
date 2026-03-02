@@ -1,0 +1,10 @@
+<!-- Text Property Binding -->
+<h1 [innerText]="appTitle"></h1>
+
+<!-- Image Source Binding -->
+<img [src]="userImageUrl" width="150">
+
+<!-- Class Binding -->
+<p [class.highlighted]="isHighlighted">
+  Today is: {{ currentDate | date:'fullDate' }}
+</p>
